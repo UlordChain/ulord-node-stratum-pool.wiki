@@ -1,7 +1,7 @@
 # 一、部署 Ulord 守护进程
 ## 1、编译
 
-请在 Ubuntu 下构建，参照 [https://github.com/UlordChain/UlordChain](https://github.com/UlordChain/UlordChain) 完成守护进程编译。
+请在 Ubuntu v16.04 下构建，参照 [https://github.com/UlordChain/UlordChain](https://github.com/UlordChain/UlordChain) 完成守护进程编译。
 
 示例：
 
