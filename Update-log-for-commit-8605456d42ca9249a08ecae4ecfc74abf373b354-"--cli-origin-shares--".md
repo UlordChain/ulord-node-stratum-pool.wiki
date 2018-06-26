@@ -1,4 +1,4 @@
-####0. Optimize the front-end module
+##0. Optimize the front-end module
 
 We have updated the master branch on the front part of the updated part includes/libs/web. Js, / libs/apiEx js, / web.
 
@@ -6,11 +6,11 @@ Where /libs/web.js and /libs/apiEx.js redefine the logic of the API part and ach
 
 After the web module optimization is removed, it is stable enough that there is no need to use multiple processes to increase stability
 
-####1. Enforce cli commands
+##1. Enforce cli commands
 
 We have enhanced the cli command for the mine pool, which can be used to interfere with the operation of the mine pool without restarting the pool.
 
-######Usage: execute node ./scripts/cli.js [command] [param1] [param2]
+###Usage: execute node ./scripts/cli.js [command] [param1] [param2]
 
 The cli command currently supported is as follows:
 
