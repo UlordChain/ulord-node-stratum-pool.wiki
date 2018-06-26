@@ -51,7 +51,6 @@ Here are some useful configuration tips
     "rewardRecipients": {
         "uVvfixZ1rAXx7ktFCNuRgHrU5yWoDNurEy": 1.0
     },
-
     "tlsOptions": {
         "enabled": false,
         "serverKey":"",
