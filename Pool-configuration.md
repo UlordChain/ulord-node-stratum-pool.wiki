@@ -57,7 +57,6 @@ Here are some useful configuration tips
         "serverCert":"",
         "ca":""
     },
-
     "paymentProcessing": {
 	"minConf": 10,
         "enabled": true,
