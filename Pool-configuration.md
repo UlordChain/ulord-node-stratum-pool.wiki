@@ -1,5 +1,7 @@
 Here are some useful configuration tips
 **config_example.json**
+
+
 "clustering": {
         "enabled": true,
         "forks": 4
@@ -35,9 +37,13 @@ Here are some useful configuration tips
             "password": ""
         }
    },
+
+
  ....
  ....
  **pool_configs/ulord.json**
+
+
  "enabled": true,
     "coin": "ulord.json",
     // pool address
@@ -73,7 +79,6 @@ Here are some useful configuration tips
             "password": "ulordpool"
         }
     },
-
     "ports": {
         "7200": {
             "tls":false,
@@ -92,7 +97,6 @@ Here are some useful configuration tips
             }
         }
     },
-
     "daemons": [
 	{   
             "host": "127.0.0.1",
