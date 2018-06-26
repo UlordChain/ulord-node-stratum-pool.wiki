@@ -1,7 +1,7 @@
 Here are some useful configuration tips
 **config_example.json**
 
-
+```
 "clustering": {
         "enabled": true,
         "forks": 4
@@ -105,3 +105,4 @@ Here are some useful configuration tips
             "password": "ulordpool"
         }
     ],
+```
