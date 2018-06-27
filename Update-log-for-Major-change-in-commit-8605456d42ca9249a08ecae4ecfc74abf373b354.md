@@ -3,8 +3,24 @@
 We have updated the master branch on the front part of the updated part includes/libs/web. Js, / libs/apiEx js, / web.
 
 Where /libs/web.js and /libs/apiEx.js redefine the logic of the API part and achieve front-end separation.The files under the web folder are static files on the front end packaged using react.js.
+Hera are new apis for fontend:
+```
+/api/chartsDataPool     //The main chart data of the mining pool recorded the calculating force of the ore pool in recent period
 
-After the web module optimization is removed, it is stable enough that there is no need to use multiple processes to increase stability
+/api/poolStats      //Operation: the whole mine pool minerCounts workerCounts, networkDiff, networkSols, totalHashrate, hashrateAverage
+
+/api/blockList?index=[pageNum]    //Get the information of today's blocks，pageNum beginning of 0
+
+/api/minerList?index=[pageNum]    //Get miners information: miner address, number of mining machines, current block submission shares, invalid shares, hashrate.With whole workerCount and minerCount behind,pageNum beginning of 0
+
+/api/minerStats?address=[address]&index=[pageNum]    //Gets the state of the mining machine in the address: hashrate, the name of the mining machine, whether it is online, the last submission time, difficulty，pageNum beginning of 0
+
+/api/chartsDataAddress?address=[address]    //Gets the chart coordinate information for the address
+
+/api/paymentsData?address=[address]?index=[pageNum]    //Get the transaction information on the address: transaction amount, transaction id, transaction time,pageNum beginning of 0
+```
+
+After the web module optimization is removed, it is stable enough that there is no need to use multiple processes to increase stability.
 
 ##1. Enforce cli commands
 
