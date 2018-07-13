@@ -18,6 +18,8 @@ Hera are new apis for fontend:
 /api/chartsDataAddress?address=[address]    //Gets the chart coordinate information for the address
 
 /api/paymentsData?address=[address]?index=[pageNum]    //Get the transaction information on the address: transaction amount, transaction id, transaction time,pageNum beginning of 0
+
+and some moniter apis
 ```
 
 After the web module optimization is removed, it is stable enough that there is no need to use multiple processes to increase stability.
@@ -30,14 +32,14 @@ We have enhanced the cli command for the mine pool, which can be used to interfe
 
 The cli command currently supported is as follows:
 
-1) getConnectios: query the real number of mining machines under this address (there may be an error, but the error is not large, considering the situation of reconnection), examples: The node cli.js getConnections UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz. This command will be generated under the logs folder UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz two log files. The log and UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz_moniter log, respectively record the number of mill on the address of each process and delivery address of shares.
+1) addMoniter: Add a listener to the suspect address.When you want to listen for low-level activity on an addres,type `node cli.js addMoniter UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz`,Your front-end routing /Moniter is then activated,You can monitor all the underlying activities of the address through this.(One at a time,You'd better remove the current address before monitoring another one)
 
-2) addBlackMember: block the share submission under this address. When you think there is a ghost miner, this is your weapon. Example: the node cli.js addBlackMember UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz.
+![screen](https://www.u1pool.com/screen.png)
 
-3) removeBlackMember: remove the address from the blacklist. The node cli.js removeBlackMember UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz.
+2) removeMoniter:remove moniter for an address.Example: `node cli.js removeMoniter UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz`.
+
+3) addBlackMember: block the share submission under this address. When you think there is a ghost miner, this is your weapon. Example: `node cli.js addBlackMember UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz`.
+
+4) removeBlackMember: remove the address from the blacklist. The node cli.js removeBlackMember UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz.
 
 In the development...
-
-####2.Remove some old apis
-
-We removed some old methods that might cause problems that were previously used to interact with cpumulti.
