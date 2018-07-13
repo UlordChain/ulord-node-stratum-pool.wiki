@@ -32,7 +32,7 @@ We have enhanced the cli command for the mine pool, which can be used to interfe
 
 The cli command currently supported is as follows:
 
-1) addMoniter: Add a listener to the suspect address.When you want to listen for low-level activity on an addres,type `node cli.js addMoniter UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz`,Your front-end routing /Moniter is then activated,You can monitor all the underlying activities of the address through this.(One at a time,You'd better remove the current address before monitoring another one)
+1) addMoniter: Add a listener to the suspect address.When you want to listen for low-level activity on an addres,type `node cli.js addMoniter UbHPPtzVu37yfuVvm1jKTozkkyGQDHKpYz`,Your front-end routing `/Moniter` is then activated,You can monitor all the underlying activities of the address through this.(One at a time,You'd better remove the current address before monitoring another one)
 
 ![screen](https://www.u1pool.com/screen.png)
 
