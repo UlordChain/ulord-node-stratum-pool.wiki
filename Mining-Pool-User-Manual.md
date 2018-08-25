@@ -166,6 +166,7 @@ vim ulord.json
 3.3 Copy the file
 
 ```
+cd ulord-node-stratum-pool
 cp -a config_example.json config.json
 ```
 
